@@ -1,0 +1,23 @@
+# Jupyter / Headless execution
+jupyter
+papermill
+nbconvert
+ipykernel
+
+# Data analysis & visualization
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+setuptools
+japanize-matplotlib
+
+# Google Workspace / GCP authentication
+google-auth
+google-api-python-client
+
+# others
+playwright
+nbformat
+google-cloud-secret-manager
