@@ -21,3 +21,4 @@ google-api-python-client
 #playwright
 nbformat
 google-cloud-secret-manager
+yfinance
