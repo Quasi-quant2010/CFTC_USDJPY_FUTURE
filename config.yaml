@@ -1,0 +1,18 @@
+# バッチ共通パラメータ定義
+# ※ GCP_PROJECT_NUMBER / WIF_CONFIG_PATH / RECIPIENT_EMAIL は
+#    cron 実行時に環境変数または引数として受け渡します。
+
+project_name: "CFTC_USDJPY_FUTURE"
+job_name: "cftc_jpy_cot_visualization"
+kernel_name: "CFTC_USDJPY_FUTURE"
+notebook_name: "cftc_jpy_cot_visualization"
+
+output_drive_path: "/content/gdrive/MyDrive/相場/レポート/cftc_jpy_cot_visualization.nbconvert.ipynb"
+exec_timeout_sec: 600
+
+secret_id: "workspace-oauth-token"
+secret_version: "latest"
+
+timezone: "Asia/Tokyo"
+lock_file: "/tmp/run_cftc_jpy_cot_visualization.lock"
+log_filename: "cron_cftc_jpy_cot_visualization.log"

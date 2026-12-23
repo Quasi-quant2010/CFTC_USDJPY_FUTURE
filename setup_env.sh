@@ -30,9 +30,9 @@ pip install --upgrade pip setuptools wheel
 echo "Installing packages from $REQ_FILE..."
 pip install --no-build-isolation -r "$REQ_FILE"
 
-# 4. Playwright 用 Chromium ブラウザの導入
-echo "Installing Playwright Chromium..."
-playwright install chromium
+## 4. Playwright 用 Chromium ブラウザの導入
+#echo "Installing Playwright Chromium..."
+#playwright install chromium
 
 echo ""
 echo "Setup complete! Activate the virtual environment with:"

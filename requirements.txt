@@ -18,6 +18,6 @@ google-auth
 google-api-python-client
 
 # others
-playwright
+#playwright
 nbformat
 google-cloud-secret-manager
