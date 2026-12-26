@@ -1,6 +1,6 @@
 # Raspberry Pi 定期実行バッチ 要件定義書（Jupyter Notebook 実行・Gmail 通知・Google Drive 保存）
 
-本ドキュメントは、`cdf-timeseries.ipynb` の定期バッチ化で確立した構成・制約・運用ルールを抽象化した汎用要件定義書です。`<project_name>` 直下の **`config.yaml`** にパラメータを記述するだけで、他 Notebook の実装・コード生成・運用にそのまま転用できます。
+本ドキュメントは、`nikkei_stock-price-prediction_by-option.ipynb` の定期バッチ化で確立した構成・制約・運用ルールを抽象化した汎用要件定義書です。`<project_name>` 直下の **`config.yaml`** にパラメータを記述するだけで、他 Notebook の実装・コード生成・運用にそのまま転用できます。
 
 ## 1. 目的と全体構成
 
@@ -108,7 +108,7 @@ lock_file: /tmp/run_cdf_job.lock
 | `VENV_DIR` | ○ | 仮想環境ディレクトリ | `PROJECT_DIR` から動的導出（`${PROJECT_DIR}/.venv`） | `${PROJECT_DIR}/.venv` |
 | `KERNEL_NAME` | ○ | `nbconvert` に指定する専用 Jupyter カーネル名（**`PROJECT_NAME` と同じ**） | `PROJECT_NAME` から動的導出 | `stock_option` |
 | `NOTEBOOK_NAME` | ○ | 実行対象 Notebook の拡張子なしベース名（**`JOB_NAME` と同じ**） | `JOB_NAME` から動的導出 | `cdf-timeseries` |
-| `INPUT_NB` | ○ | 実行対象の Notebook パス | `${PROJECT_DIR}/${NOTEBOOK_NAME}.ipynb` | `${PROJECT_DIR}/cdf-timeseries.ipynb` |
+| `INPUT_NB` | ○ | 実行対象の Notebook パス | `${PROJECT_DIR}/${NOTEBOOK_NAME}.ipynb` | `${PROJECT_DIR}/nikkei_stock-price-prediction_by-option.ipynb` |
 | `OUTPUT_NB` | ○ | `nbconvert` が出力する実行済み Notebook パス | `${PROJECT_DIR}/${NOTEBOOK_NAME}.nbconvert.ipynb` | `${PROJECT_DIR}/cdf-timeseries.nbconvert.ipynb` |
 | `OUTPUT_DRIVE_PATH` | ○ | Google Drive 保存先パス（Colab 表記または相対表記） | `config.yaml`（`output_drive_path`） | `/content/gdrive/MyDrive/相場/レポート/cdf-timeseries.nbconvert.ipynb` |
 | `EXEC_TIMEOUT_SEC` | ○ | Notebook 実行のタイムアウト秒数 | `config.yaml`（`exec_timeout_sec`） | `600` |
